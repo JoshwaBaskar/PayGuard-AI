@@ -1,0 +1,8 @@
+{
+  "name": "PayGuard AI",
+  "description": "PayGuard AI — Intelligent Payment Security. Enterprise online payment fraud detection, risk scoring, alert triage, and investigation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
